@@ -8,4 +8,6 @@
 
 [Fix crash caused by cancel in stopWorkers](https://github.com/quentin452/Angelica-Biggess-Pack-Cat-Edition/commit/4490a77eb2ceaefeb31181c3f5182411cb026a9e)
 
-[Try to Fix crash "No result was produced by the task"](https://github.com/quentin452/Angelica-Biggess-Pack-Cat-Edition/commit/127ffee46c0ab4dd65f0d08d5f41204fcbf3f5b4)
+[probably fix stopWorker infinite loop?](https://github.com/quentin452/Angelica-Biggess-Pack-Cat-Edition/commit/d9704fccb10f817ad4705fa19d1b0a3a1105cbdc)
+
+[Don't throw exceptinon if !job.isCancelled just return](https://github.com/quentin452/Angelica-Biggess-Pack-Cat-Edition/commit/6c10192768791601e79306d11fa4f1814430383a)
