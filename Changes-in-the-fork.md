@@ -11,3 +11,7 @@
 [probably fix stopWorker infinite loop?](https://github.com/quentin452/Angelica-Biggess-Pack-Cat-Edition/commit/d9704fccb10f817ad4705fa19d1b0a3a1105cbdc)
 
 [Don't throw exceptinon if !job.isCancelled just return](https://github.com/quentin452/Angelica-Biggess-Pack-Cat-Edition/commit/6c10192768791601e79306d11fa4f1814430383a)
+
+Fix Invalid framebuffer operation from Hud Caching 
+
+Remove Notfine support for TwilightForest , fix compat between twilight/angelica/lotr mod
